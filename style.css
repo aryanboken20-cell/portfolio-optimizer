@@ -1,0 +1,140 @@
+/* Polish on top of Streamlit's dark theme — metric cards, headers, sidebar */
+
+/* Hide hamburger and footer */
+#MainMenu, footer { visibility: hidden; }
+
+/* Tighter top padding */
+.block-container {
+    padding-top: 1.5rem !important;
+    padding-bottom: 2rem !important;
+    max-width: 1400px;
+}
+
+/* Hero header */
+.hero-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #E6EDF3;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.1rem;
+}
+.hero-subtitle {
+    font-size: 0.95rem;
+    color: #8B949E;
+    margin-bottom: 1.2rem;
+}
+
+/* Section dividers */
+.section-header {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #E6EDF3;
+    margin: 1.5rem 0 0.6rem 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #21262D;
+}
+
+/* Custom metric card */
+.metric-card {
+    background: linear-gradient(135deg, #161B22 0%, #1C2128 100%);
+    border: 1px solid #21262D;
+    border-radius: 8px;
+    padding: 14px 18px;
+    height: 100%;
+    transition: border-color 0.15s ease;
+}
+.metric-card:hover { border-color: #00D4AA; }
+
+.metric-label {
+    font-size: 0.78rem;
+    color: #8B949E;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+}
+.metric-value {
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: #E6EDF3;
+    line-height: 1.1;
+}
+.metric-value.positive { color: #00D4AA; }
+.metric-value.negative { color: #F85149; }
+.metric-value.neutral { color: #58A6FF; }
+
+.metric-delta {
+    font-size: 0.8rem;
+    color: #8B949E;
+    margin-top: 2px;
+}
+
+/* Streamlit native metric refinement */
+[data-testid="stMetricValue"] {
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+}
+
+/* Sidebar polish */
+[data-testid="stSidebar"] {
+    background-color: #0A0E13;
+    border-right: 1px solid #21262D;
+}
+[data-testid="stSidebar"] .stMarkdown h3 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #8B949E;
+    margin-top: 1rem;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 4px;
+    background-color: transparent;
+}
+.stTabs [data-baseweb="tab"] {
+    background-color: #161B22;
+    border-radius: 6px 6px 0 0;
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    color: #8B949E;
+}
+.stTabs [aria-selected="true"] {
+    background-color: #21262D !important;
+    color: #00D4AA !important;
+    border-bottom: 2px solid #00D4AA;
+}
+
+/* Buttons */
+.stButton button {
+    background-color: #00D4AA;
+    color: #0E1117;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 0.5rem 1.2rem;
+}
+.stButton button:hover {
+    background-color: #0A8F75;
+    color: white;
+}
+
+/* Download button */
+.stDownloadButton button {
+    background-color: transparent;
+    color: #00D4AA;
+    border: 1px solid #00D4AA;
+}
+.stDownloadButton button:hover {
+    background-color: #00D4AA;
+    color: #0E1117;
+}
+
+/* DataFrames */
+[data-testid="stDataFrame"] {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Alert boxes */
+.stAlert { border-radius: 6px; }
